@@ -198,5 +198,3 @@
     <a href="https://github.com/campanerutii">Pedro Campaneruti</a>
   </p>
 </div>
-path.write_text(readme, encoding="utf-8")
-print(f"Arquivo criado: {path}")
